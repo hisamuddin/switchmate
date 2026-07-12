@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="SwitchMate.Api/SwitchMate.Api.csproj" />
+    <Project Path="SwitchMate.Application/SwitchMate.Application.csproj" />
+    <Project Path="SwitchMate.Domain/SwitchMate.Domain.csproj" />
+    <Project Path="SwitchMate.Infrastructure/SwitchMate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="SwitchMate.UnitTest/SwitchMate.UnitTest.csproj" />
+  </Folder>
+</Solution>
